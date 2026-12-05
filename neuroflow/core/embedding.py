@@ -4,7 +4,7 @@ Embedding engine with dual-mode execution:
   - Fallback mode: Deterministic hash-projection embeddings for CI/offline environments
 
 The fallback produces consistent, reproducible vectors using multi-bucket
-locality-sensitive hashing. This isn't random noise — semantically similar
+locality-sensitive hashing. This isn't random noise; semantically similar
 texts will produce somewhat similar vectors, enough to validate pipeline
 correctness without downloading transformer weights.
 """

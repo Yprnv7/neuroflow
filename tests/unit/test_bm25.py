@@ -28,7 +28,7 @@ class TestBM25Index:
         idx = BM25Index()
         idx.build(bm25_corpus)
         results = idx.search("raft leader election consensus", top_k=3)
-        # d1 and d3 both mention leader election — they should rank top
+        # d1 and d3 both mention leader election; they should rank top
         top_ids = [bm25_corpus[r[0]].id for r in results]
         assert "d1" in top_ids[:2]
         assert "d3" in top_ids[:2]

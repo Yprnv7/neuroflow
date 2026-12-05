@@ -38,7 +38,7 @@ def generate_corpus(n: int) -> list[DocumentChunk]:
 
 def main():
     print("=" * 70)
-    print("  NEUROFLOW ENGINE — PERFORMANCE BENCHMARK SUITE")
+    print("  NEUROFLOW ENGINE: PERFORMANCE BENCHMARK SUITE")
     print("=" * 70)
 
     corpus_size = 500

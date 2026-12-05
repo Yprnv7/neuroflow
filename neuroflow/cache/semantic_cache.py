@@ -4,7 +4,7 @@ In-memory semantic cache using vectorized cosine similarity.
 Cache entries store the query embedding alongside the retrieval results.
 On a new query, the cache performs a matrix-vector dot product against
 all stored query embeddings. If the best match exceeds the similarity
-threshold, the cached results are returned directly — bypassing the
+threshold, the cached results are returned directly, bypassing the
 entire retrieval and reranking pipeline.
 
 Eviction policy: LFU (Least Frequently Used) with age tiebreaker.

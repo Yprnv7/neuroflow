@@ -6,7 +6,7 @@ sequential access. Query time is O(N) via a single matrix-vector dot product,
 which is efficient for corpora up to ~100K chunks on modern hardware.
 
 For larger corpora, this would be replaced with an approximate nearest
-neighbor index (HNSW, IVF-PQ) — but the interface contract stays identical.
+neighbor index (HNSW, IVF-PQ), while the interface contract stays identical.
 """
 
 from __future__ import annotations

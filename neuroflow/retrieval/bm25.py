@@ -29,7 +29,7 @@ from neuroflow.utils.logging import get_logger
 
 logger = get_logger(__name__)
 
-# Precompiled tokenization pattern — alphanumeric sequences of 2+ chars
+# Precompiled tokenization pattern for alphanumeric sequences of 2+ chars
 _TOKEN_RE = re.compile(r"\b[a-z0-9]{2,}\b")
 
 

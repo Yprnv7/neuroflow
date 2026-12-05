@@ -1,4 +1,4 @@
-# NeuroFlow (v1 — Deprecated & Superseded)
+# NeuroFlow (v1: Deprecated & Superseded)
 
 > **Notice:** This repository contains the initial prototype of NeuroFlow. It has been superseded by **[NeuroFlow Hybrid RAG](https://github.com/Yprnv7/neuroflow-hybrid-rag)**.
 
