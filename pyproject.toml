@@ -9,7 +9,7 @@ description = "High-Throughput Hybrid RAG Engine with Semantic Caching, Cross-En
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Yprnv7" }]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
     "fastapi>=0.110.0",
     "uvicorn[standard]>=0.28.0",
